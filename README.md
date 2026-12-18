@@ -1,4 +1,4 @@
-# ny-medisure-website
+
 # NY Medisure – AI-Assisted Healthcare Website
 
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
