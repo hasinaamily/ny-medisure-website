@@ -1,0 +1,3684 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap");
+*{box-sizing:border-box;}
+:root {
+  --navy: #102B46;
+  --blue: #1C5275;
+  --teal: #087F83;
+  --mint: #A8DCD5;
+  --ink: #20384D;
+  --muted: #687C8D;
+  --pale: #F4F7FA;
+  --white: #FFFFFF;
+  --border: #E4EBF0;
+  --shadow: 0 12px 35px rgba(16, 43, 70, 0.08);
+  --radius: 16px;
+} .visual-bottom strong,.visual-bottom small{display:block;}.about-art {
+  min-height: 390px;
+  height: auto;
+  border-radius: 28px;
+  background: transparent;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: visible;
+}
+.visual-bottom strong{font:800 15px Manrope;}.round-arrow{width:37px;height:37px;border-radius:50%;background:#e3f6f2;display:grid;place-items:center;color:#148c89;}.floating-note{display:flex;gap:11px;align-items:center;}.note-check{width:30px;height:30px;border-radius:9px;background:#dff5ef;color:#13998c;display:grid;place-items:center;}.floating-note strong,.floating-note small{display:block;}.floating-note strong{font-size:11px;color:var(--navy);}.floating-note small{font-size:10px;color:#81929d;margin-top:4px;}.decor{position:absolute;border:1px solid #8ed7cf;border-radius:50%;width:90px;height:90px;right:-12px;top:7px;}.decor-two{width:35px;height:35px;right:5px;top:55px;background:#bce9e2;border:0;}.strip-inner{color:#35546b;font:700 13px Manrope;}.strip-inner>span{font-size:9px;letter-spacing:1.7px;color:#8a9ba6;}.strip-inner b{height:4px;width:4px;background:#a5c5c7;border-radius:50%;}.section{padding:100px 0;}.section-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:42px;gap:35px;}.dark-eyebrow{color:#169c98;}.section-heading h2,.center-heading h2,.about-copy h2{font-size:clamp(30px,4vw,43px);line-height:1.18;margin:14px 0 0;}.section-heading>p{max-width:360px;color:#748796;font-size:14px;line-height:1.8;margin:0;}.service-icon{place-items:center;}.service-card h3{font:800 16px Manrope;margin:20px 0 10px;}.service-card a{font-size:11px;}.service-card a span{padding-left:7px;}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;}.about-art:before,.about-art:after{content:"";position:absolute;border:1px solid #ffffff22;border-radius:50%;width:300px;height:300px;}.about-art:after{width:420px;height:420px;}.about-circle{width:190px;height:190px;border:1px solid #66d8cb;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;z-index:1;}.about-circle span{font:800 53px Manrope;letter-spacing:-5px;}.about-circle span:after{content:"+";color:#54d6c7;font-size:28px;}.about-circle b{font:800 13px Manrope;letter-spacing:3px;}.about-circle small{font-size:7px;letter-spacing:1.3px;color:#b5e3df;margin-top:9px;}.about-caption{position:absolute;bottom:20px;right:22px;color:#b5dcd9;font-size:11px;}.about-copy h2{margin-bottom:18px;}.about-copy>p{font-size:14px;line-height:1.9;color:#6d8290;}.check-list{padding:0;list-style:none;margin:22px 0 27px;}.check-list li{margin:12px 0;color:#36546a;font-size:13px;}.check-list li:before{content:"✓";color:#159d96;font-weight:800;margin-right:11px;}.center-heading{text-align:center;}.center-heading .eyebrow{justify-content:center;}.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:55px;margin-top:55px;}.step{border-top:1px solid #dce8eb;padding-top:22px;}.step>span{font:800 12px Manrope;color:#18a5a0;}.step h3{font:800 17px Manrope;color:var(--navy);margin:17px 0 10px;}.step p{font-size:13px;line-height:1.8;color:#7b8d99;}.cta-section{background:var(--navy);padding:55px 0;}.cta-inner{display:flex;align-items:center;justify-content:space-between;}.cta-inner .eyebrow{color:#6ce0d2;}.cta-inner h2{color:white;font-size:32px;margin:12px 0 8px;}.cta-inner p{color:#b8cad5;font-size:13px;margin:0;}.btn-light{background:#fff;color:var(--navy);}.footer{padding:45px 0 20px;}.footer-main{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:35px;}.brand-footer .brand-mark{background:#164667;}.brand-footer .brand-name{color:#fff;}.brand-footer .brand-name small{color:#9db2c0;}.footer-main>p{font-size:11px;margin:0;}.footer-contact{display:flex;flex-direction:column;gap:7px;font-size:12px;}.legal{border-top:1px solid #ffffff20;padding-top:20px;font-size:10px;line-height:1.7;color:#91a6b5;}.legal p:first-child{max-width:900px;}.legal p:last-child{display:flex;justify-content:space-between;}.modal{position:fixed;inset:0;background:#061d33b8;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;overflow:auto;}.modal.is-open{display:flex;}.modal-panel{background:white;border-radius:17px;padding:35px;width:min(650px,100%);max-height:95vh;overflow:auto;position:relative;}.modal-close{position:absolute;right:18px;top:13px;border:0;background:#eef5f5;border-radius:50%;width:34px;height:34px;font-size:22px;cursor:pointer;color:var(--navy);}.modal-panel h2{font-size:29px;margin:12px 0;}.modal-intro{font-size:12px;line-height:1.7;color:#718493;}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;}.form-grid label{font-size:11px;font-weight:700;color:#36546b;}.form-grid input,.form-grid select{display:block;width:100%;margin-top:7px;border:1px solid #dce7eb;border-radius:7px;padding:12px;background:#fbfdfd;color:#24445a;outline-color:#20b8b0;font-size:12px;}.consent{display:flex;align-items:flex-start;gap:9px;font-size:10px;line-height:1.6;color:#657c8b;margin:18px 0;}.consent input{margin-top:2px;}.form-submit{width:100%;}.form-note{font-size:9px;line-height:1.6;color:#9a6a31;margin:12px 0 0;}.form-success{font-size:13px;line-height:1.7;}@media(max-width:850px){.nav-links{gap:15px}.nav-links>a{font-size:11px}.hero-grid{gap:20px}.hero-visual{transform:scale(.92)}.about-grid{gap:40px}}@media(max-width:680px){.container{width:min(100% - 36px,520px)}.topbar-inner{height:34px;font-size:9px}.site-header{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:white;padding:20px 25px 25px;box-shadow:0 15px 25px #102e4218;flex-direction:column;align-items:stretch;gap:20px}.nav-links.show{display:flex}.nav-links>a{font-size:14px}.hero{padding:55px 0 60px}.hero-grid{grid-template-columns:1fr}.hero-visual{min-height:360px;transform:none;margin-top:10px}.visual-card{max-width:390px}.floating-note{left:0;bottom:0}.decor{right:0}.trust-row{flex-wrap:wrap;gap:8px;font-size:9px}.section{padding:70px 0}.section-heading{display:block}.section-heading>p{margin-top:17px}.service-grid{grid-template-columns:1fr 1fr;gap:11px}.service-card{padding:19px 15px}.service-card p{min-height:80px}.about-section{padding:65px 0}.about-grid{grid-template-columns:1fr;gap:35px}.about-art{height:280px}.steps-grid{grid-template-columns:1fr;gap:25px;margin-top:35px}.cta-inner{display:block}.cta-inner .btn{margin-top:25px}.footer-main{align-items:flex-start;flex-direction:column}.footer-contact{flex-direction:row;gap:20px}.legal p:last-child{display:block}.legal p:last-child a{margin-left:10px}.modal-panel{padding:28px 20px}.form-grid{grid-template-columns:1fr 1fr}}@media(max-width:390px){.service-grid{grid-template-columns:1fr}.service-card p{min-height:0}.hero-actions{gap:16px}.hero-actions .btn{padding:13px}.text-link{font-size:11px}.form-grid{grid-template-columns:1fr}}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 24px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+/* NY MEDISURE — PREMIUM COLOR REDESIGN */
+/* Main backgrounds */
+/* Main headings */
+/* Header and navigation */
+.nav-links > a:hover,
+.text-link:hover {
+  color: var(--teal);
+}
+/* Brand */
+.brand-mark {
+  background: var(--navy);
+}
+.brand-mark span {
+  color: var(--mint);
+}
+/* Accent text and icons */
+.eyebrow,
+.dark-eyebrow,
+.service-card a,
+.check-list li:before {
+  color: var(--teal);
+}
+.eyebrow-dot {
+  background: var(--teal);
+}
+/* Service cards */
+.service-card {
+  border-color: var(--border);
+}
+/* Buttons */
+.btn {
+  border-color: var(--teal);
+}
+.btn:hover {
+  border-color: var(--navy);
+}
+/* Footer */
+/* Form fields */
+.form-grid input,
+.form-grid select {
+  border-color: var(--border);
+}
+.form-grid input:focus,
+.form-grid select:focus {
+  border-color: var(--teal);
+  outline-color: var(--teal);
+}
+/* Successful inquiry submission */
+.form-success {
+  padding: 28px 24px;
+  margin-top: 20px;
+  text-align: center;
+  background: #eaf7f5;
+  border: 1px solid #b8e4dc;
+  border-radius: 14px;
+  color: #123c42;
+}
+.form-success h3 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #087f72;
+}
+.form-success p {
+  margin: 8px 0;
+  line-height: 1.6;
+  font-size: 15px;
+}
+/* PREMIUM GLOWING HERO DESIGN */
+.hero {
+  background:
+    radial-gradient(
+      ellipse at 15% 20%,
+      rgba(83, 150, 225, 0.22),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 15%,
+      rgba(8, 127, 131, 0.19),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 70% 100%,
+      rgba(168, 220, 213, 0.35),
+      transparent 45%
+    ),
+    linear-gradient(125deg, #F4F8FC, #FFFFFF 55%, #EAF6F5);
+}
+.hero::before {
+  width: 480px;
+  height: 480px;
+  top: -180px;
+  left: -140px;
+  border-radius: 50%;
+  filter: blur(90px);
+  z-index: 0;
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  right: -120px;
+  bottom: -170px;
+  border-radius: 50%;
+  background: rgba(8, 127, 131, 0.16);
+  filter: blur(85px);
+  pointer-events: none;
+  z-index: 0;
+}
+/* PREMIUM GLASS HEALTHCARE CARD */
+.visual-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.visual-card > * {
+  position: relative;
+  z-index: 1;
+}
+.visual-card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 38px 85px rgba(16, 43, 70, 0.20),
+    0 0 45px rgba(8, 127, 131, 0.22),
+    inset 0 1px 2px rgba(255, 255, 255, 0.95);
+}
+/* Shining gradient buttons */
+/* ==================================
+   NY MEDISURE PREMIUM HERO BACKGROUND
+================================== */
+.hero {
+  position: relative;
+  isolation: isolate;
+}
+/* Remove previous decorative glow overlays */
+.hero::before,
+.hero::after {
+  content: none;
+}
+/* Keep the content above the background */
+/* Premium translucent illustration card */
+.visual-card {
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 20px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  box-shadow:
+    0 25px 65px rgba(16, 43, 70, 0.16),
+    0 0 30px rgba(8, 127, 131, 0.12);
+}
+/* Premium gradient buttons */
+.btn {
+  border-radius: 12px;
+}
+.btn:hover {
+  color: #FFFFFF;
+  transform: translateY(-3px);
+}
+/* Mobile background positioning */
+@media (max-width: 680px) {
+  .hero {
+    background-position: 65% center;
+    padding: 55px 0 65px;
+  }
+}
+/* Hero text readability */
+.hero h1 {
+  color: var(--navy);
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.25);
+}
+.hero .hero-intro {
+  color: #36546B;
+  font-weight: 500;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.35);
+}
+/* PREMIUM GLASS SERVICE CARDS */
+/* PREMIUM LUMINOUS SERVICE CARDS */
+/* Soft light reflection */
+.service-card::before {
+  top: -65px;
+  right: -65px;
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+}
+.service-card > * {
+  position: relative;
+  z-index: 1;
+}
+/* Hover glow */
+/* Refined service icons */
+/* PREMIUM GLOWING SERVICES BACKGROUND */
+.section:has(.service-grid) {
+  position: relative;
+  overflow: hidden;
+}
+/* GLOSSY SERVICE CARDS */
+/* MORE COLOR AND SHINE IN SERVICE ICONS */
+/* ==========================================
+   NY MEDISURE — PREMIUM LUMINOUS DESIGN
+   ========================================== */
+/* Overall page colors and text contrast */
+body {
+  background: #F5FAFD;
+}
+p {
+  color: #526B80;
+}
+/* Header */
+/* Main hero — stronger blue and teal lighting */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 75% 35%, rgba(255,255,255,0.85), transparent 3%),
+    radial-gradient(circle at 20% 70%, rgba(255,255,255,0.65), transparent 4%),
+    radial-gradient(circle at 95% 80%, rgba(255,255,255,0.70), transparent 5%);
+}
+.hero-grid {
+  position: relative;
+  z-index: 2;
+}
+/* Make main heading stand out */
+h1 {
+  text-shadow: 0 2px 18px rgba(255,255,255,0.55);
+}
+/* Improve paragraph visibility */
+.hero-intro,
+.section-heading > p,
+.service-card p,
+.about-copy > p,
+.step p {
+  color: #435F75;
+}
+/* Glowing section background */
+.section:has(.service-grid) {
+  background:
+    radial-gradient(ellipse at 5% 20%, rgba(76, 190, 220, 0.25), transparent 40%),
+    radial-gradient(ellipse at 95% 75%, rgba(8, 127, 131, 0.20), transparent 42%),
+    linear-gradient(135deg, #F0F9FF, #E6F7F7 50%, #F5FBFF);
+}
+/* Service cards */
+/* Glowing service icons */
+/* About section */
+/* How it works section */
+.steps-grid .step {
+  border-top: 2px solid rgba(8, 127, 131, 0.30);
+}
+.step > span {
+  color: #087F83;
+}
+/* Stronger buttons with a soft glow */
+.btn {
+  background: linear-gradient(110deg, #087F83, #1C5275);
+  border: 1px solid rgba(255,255,255,0.35);
+  color: #FFFFFF;
+}
+.btn:hover {
+  background: linear-gradient(110deg, #102B46, #087F83);
+  box-shadow:
+    0 12px 30px rgba(8, 127, 131, 0.35),
+    0 0 25px rgba(65, 190, 205, 0.30);
+}
+/* Contact area */
+.modal-panel {
+  box-shadow:
+    0 20px 65px rgba(16, 43, 70, 0.20),
+    0 0 25px rgba(8, 127, 131, 0.12);
+}
+/* Smooth visual transitions */
+.service-card,
+.btn,
+.service-icon {
+  transition: all 0.3s ease;
+}
+/* PREMIUM TEXT VISIBILITY AND BUTTON UPGRADE */
+/* Navigation text */
+.nav-links {
+  font-size: 14px;
+  font-weight: 700;
+  color: #102B46;
+}
+.nav-links > a:hover {
+  color: #087F83;
+}
+/* Top navigation button */
+.nav-links .btn,
+.site-header .btn {
+  font-size: 16px;
+  font-weight: 800;
+  padding: 16px 25px;
+  letter-spacing: 0.2px;
+}
+/* Main headings */
+h1, h2, h3 {
+  color: #102B46;
+  text-shadow: 0 2px 12px rgba(255, 255, 255, 0.45);
+}
+/* Highlighted heading words */
+h1 em, h2 em {
+  color: #087F83;
+  text-shadow: 0 2px 16px rgba(8, 127, 131, 0.22);
+}
+/* Hero paragraph */
+.hero-intro {
+  font-weight: 500;
+  text-shadow: 0 1px 8px rgba(255, 255, 255, 0.65);
+}
+/* Section descriptions */
+.section-heading > p,
+.about-copy > p,
+.service-card p,
+.step p {
+  color: #405B70;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.85;
+}
+/* Navigation and hero buttons */
+.btn {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  box-shadow:
+    0 8px 25px rgba(8, 127, 131, 0.30),
+    0 0 20px rgba(65, 190, 205, 0.25);
+}
+/* Service headings */
+/* NY Medisure company logo */
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.brand-logo {
+  display: block;
+  width: 180px;
+  height: 65px;
+  max-width: 100%;
+  object-fit: contain;
+}
+/* Premium navigation header */
+.nav-wrap {
+  min-height: 88px;
+}
+.nav-links {
+  gap: 32px;
+}
+.nav-links a:hover {
+  color: var(--teal);
+}
+/* Header call-to-action button */
+.btn-small {
+  font-size: 15px;
+  font-weight: 700;
+  padding: 16px 25px;
+  box-shadow: 0 7px 22px rgba(8, 127, 131, 0.22);
+}
+.btn-small:hover {
+  box-shadow: 0 10px 28px rgba(8, 127, 131, 0.32);
+}
+/* Premium glass-style navigation text */
+.nav-links a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #163D5C;
+  font-size: 15px;
+  font-weight: 700;
+  text-shadow: 0 1px 2px rgba(8, 127, 131, 0.12);
+  transition: all 0.3s ease;
+}
+/* Glowing bullet */
+.nav-links a::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+  opacity: 0;
+  transform: scale(0.4);
+  transition: all 0.3s ease;
+}
+.nav-links a.active::before {
+  opacity: 1;
+  transform: scale(1);
+}
+/* Different selected colors */
+.nav-links a:nth-of-type(1).active {
+  color: #087F83;
+}
+.nav-links a:nth-of-type(2).active {
+  color: #2875D0;
+}
+.nav-links a:nth-of-type(3).active {
+  color: #26966F;
+}
+.nav-links a:nth-of-type(4).active {
+  color: #8054C7;
+}
+/* Individual navigation hover colors */
+.nav-links a:nth-of-type(1):hover {
+  color: #087F83;
+  text-shadow: 0 0 12px rgba(8, 127, 131, 0.5);
+}
+.nav-links a:nth-of-type(2):hover {
+  color: #2875D0;
+  text-shadow: 0 0 12px rgba(40, 117, 208, 0.5);
+}
+.nav-links a:nth-of-type(3):hover {
+  color: #26966F;
+  text-shadow: 0 0 12px rgba(38, 150, 111, 0.5);
+}
+.nav-links a:nth-of-type(4):hover {
+  color: #8054C7;
+  text-shadow: 0 0 12px rgba(128, 84, 199, 0.5);
+}
+/* Show glowing bullet on hover */
+.nav-links a:hover::before {
+  opacity: 1;
+  transform: scale(1);
+}
+/* Shiny Check My Options button */
+.nav-links .btn-small {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(115deg, #087F83, #2589B8, #174F78);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 800;
+  box-shadow:
+    0 0 12px rgba(8, 127, 131, 0.35),
+    0 8px 25px rgba(16, 43, 70, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: all 0.3s ease;
+}
+.nav-links .btn-small:hover {
+  box-shadow:
+    0 0 20px rgba(8, 127, 131, 0.55),
+    0 10px 30px rgba(16, 43, 70, 0.28);
+  transform: translateY(-3px);
+}
+/* =================================
+   NY MEDISURE PREMIUM HEADER
+================================= */
+/* Main header */
+/* TOP WHITE ROW */
+.header-top {
+  background: linear-gradient(110deg, #ffffff, #f2f9fc);
+  border-bottom: 1px solid #e4edf3;
+}
+.header-top-inner {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+.header-top .brand-logo {
+  width: 190px;
+  height: 68px;
+  object-fit: contain;
+}
+/* Contact information */
+.header-contact {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+.header-tagline {
+  color: #687c8d;
+  font-size: 13px;
+  font-weight: 600;
+}
+.header-phone,
+.header-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #173e5c;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+.header-phone span,
+.header-email span {
+  color: #087f83;
+  font-size: 19px;
+}
+.header-phone:hover,
+.header-email:hover {
+  color: #087f83;
+  text-shadow: 0 0 9px rgba(8, 127, 131, 0.2);
+}
+/* BLUE GLASS NAVIGATION ROW */
+.header-nav {
+  background:
+    linear-gradient(
+      110deg,
+      rgba(16, 43, 70, 0.97),
+      rgba(28, 82, 117, 0.96),
+      rgba(8, 127, 131, 0.94)
+    );
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 7px 22px rgba(16, 43, 70, 0.20);
+}
+.header-nav .nav-wrap {
+  min-height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+/* Navigation text */
+.header-nav .nav-links a {
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 0 1px 5px rgba(255, 255, 255, 0.18);
+  transition: all 0.3s ease;
+}
+.header-nav .nav-links a:hover {
+  text-shadow: 0 0 12px rgba(255, 255, 255, 0.55);
+}
+/* Keep individual hover colors */
+.header-nav .nav-links a:nth-of-type(1):hover {
+  color: #8ff0dc;
+}
+.header-nav .nav-links a:nth-of-type(2):hover {
+  color: #a9ceff;
+}
+.header-nav .nav-links a:nth-of-type(3):hover {
+  color: #a7f0c5;
+}
+.header-nav .nav-links a:nth-of-type(4):hover {
+  color: #d7baff;
+}
+/* Glowing navigation button */
+.header-nav .nav-links .btn-small {
+  background: linear-gradient(
+    115deg,
+    #19a6a0,
+    #2589c2,
+    #174f78
+  );
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  box-shadow:
+    0 0 15px rgba(8, 127, 131, 0.4),
+    0 7px 22px rgba(0, 0, 0, 0.2);
+}
+.header-nav .nav-links .btn-small:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 0 24px rgba(76, 226, 214, 0.65),
+    0 10px 28px rgba(0, 0, 0, 0.25);
+}
+/* MOBILE HEADER */
+@media (max-width: 760px) {
+  .header-top-inner {
+    gap: 8px;
+    min-height: auto;
+    flex-direction: column;
+    padding-top: 10px;
+    padding-bottom: 12px;
+  }
+  .header-top .brand-logo {
+    width: 165px;
+    height: 58px;
+  }
+  .header-contact {
+    justify-content: center;
+    gap: 10px 16px;
+  }
+  .header-tagline {
+    width: 100%;
+    text-align: center;
+  }
+  .header-phone,
+  .header-email {
+    font-size: 12px;
+  }
+  .header-nav .nav-wrap {
+    min-height: 58px;
+    justify-content: flex-end;
+  }
+}
+/* ONE-ROW PREMIUM GLOSSY HEADER */
+.site-header {
+  position: relative;
+  z-index: 1000;
+
+  height: auto;
+  min-height: 110px;
+  padding: 12px 0;
+
+  background: linear-gradient(
+    110deg,
+    #0B2540 0%,
+    #164B70 48%,
+    #087F83 100%
+  );
+
+  border-bottom: 1px solid rgba(115, 240, 250, 0.35);
+
+  box-shadow:
+    0 7px 25px rgba(16, 43, 70, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+.header-main-inner {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.header-main-inner .brand-logo {
+  width: 155px;
+  height: 65px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 9px;
+  padding: 4px;
+}
+.header-main-inner .nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  flex: 1;
+}
+/* PREMIUM GLOSSY NAVIGATION TEXT */
+.header-main-inner .nav-links a {
+  color: #F4FCFF;
+  font-size: 14px;
+  font-weight: 800;
+  white-space: nowrap;
+  text-shadow:
+    0 1px 2px rgba(0, 0, 0, 0.25),
+    0 0 8px rgba(160, 240, 255, 0.18);
+  transition:
+    color 0.3s ease,
+    text-shadow 0.3s ease;
+}
+/* GLOWING NAVIGATION HOVER */
+.header-main-inner .nav-links a:hover {
+  color: #8DF5FF;
+  text-shadow:
+    0 0 8px rgba(70, 230, 245, 0.55),
+    0 0 16px rgba(70, 230, 245, 0.25);
+}
+.header-main-inner .header-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  flex-shrink: 0;
+}
+.header-main-inner .header-phone,
+.header-main-inner .header-email {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.header-main-inner .header-phone:hover,
+.header-main-inner .header-email:hover {
+  color: #A8DCD5;
+}
+.header-main-inner .menu-toggle {
+  display: none;
+}
+/* LIGHTER WEBSITE BODY */
+body {
+  background-color: #F7FAFC;
+}
+.section {
+  background-color: #F7FAFC;
+}
+/* MOBILE HEADER */
+@media (max-width: 1000px) {
+  .header-main-inner {
+    min-height: 75px;
+    flex-wrap: wrap;
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .header-main-inner .menu-toggle {
+    display: block;
+  }
+  .header-main-inner .nav-links {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .header-main-inner .nav-links.open {
+    display: flex;
+  }
+  .header-main-inner .header-contact {
+    margin-left: auto;
+  }
+}
+/* Real healthcare consultation photo */
+.consultation-photo {
+  box-shadow: 0 12px 30px rgba(16, 43, 70, 0.15);
+}
+/* Premium glass-style hero card */
+.visual-card.main-visual {
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 20px 55px rgba(16, 43, 70, 0.18);
+  backdrop-filter: blur(14px);
+}
+/* NY Medisure hero consultation photo */
+/* FIX NY MEDISURE HERO IMAGE */
+.hero-visual {
+  background-image: none !important;
+}
+.hero-visual::before,
+.hero-visual::after,
+.main-visual::before,
+.main-visual::after {
+  background-image: none !important;
+  content: none !important;
+}
+/* RESTORE HERO BACKGROUND IMAGE */
+/* FIX NY MEDISURE HERO LAYOUT */
+.hero {
+  background-image: url("./hero-healthcare-bg.png") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 75px 0 85px;
+  overflow: hidden;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.hero-copy {
+  min-width: 0;
+}
+.hero-copy h1 {
+  font-size: clamp(38px, 4vw, 54px);
+  margin: 18px 0;
+}
+.hero-visual {
+  min-width: 0;
+  width: 100%;
+  min-height: 0;
+  position: relative;
+  display: block;
+  transform: none;
+}
+.visual-card.main-visual {
+  width: 100%;
+  max-width: 460px;
+  margin: 0 auto;
+}
+.consultation-photo {
+  display: block;
+  margin: 14px 0;
+}
+@media (max-width: 680px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .hero-copy h1 {
+    font-size: 38px;
+  }
+  .hero-visual {
+    min-height: 0;
+  }
+  .visual-card.main-visual {
+    max-width: 100%;
+  }
+  .consultation-photo {
+    height: 250px;
+  }
+  .floating-note {
+    left: 5px;
+    bottom: -20px;
+  }
+}
+/* NY MEDISURE — TYPOGRAPHY FOUNDATION */
+body {
+  font-family: "DM Sans", Arial, sans-serif;
+  color: #20384D;
+}
+h1, h2, h3, h4, .brand-name, .nav-links {
+  font-family: "Manrope", Arial, sans-serif;
+}
+h1, h2, h3 {
+  font-weight: 800;
+}
+p {
+  font-family: "DM Sans", Arial, sans-serif;
+}
+/* NY MEDISURE — CENTERED WEBSITE LAYOUT */
+.container {
+  width: min(1200px, calc(100% - 64px));
+  margin-left: auto;
+  margin-right: auto;
+}
+/* Better hero alignment */
+.hero-grid {
+  align-items: center;
+  gap: 55px;
+}
+/* Better spacing in trust indicators */
+.trust-row i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #087F83;
+}
+/* Mobile layout */
+@media (max-width: 680px) {
+  .container {
+    width: calc(100% - 36px);
+  }
+  .hero-grid {
+    gap: 35px;
+  }
+}
+/* MOBILE HEADER AND HERO FIX */
+@media (max-width: 680px) {
+  /* Hide contact details that are overflowing the header */
+  .header-main-inner .header-contact {
+    display: none;
+  }
+  /* Keep hero buttons neatly arranged */
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+  }
+  .hero-actions .btn {
+    flex-shrink: 0;
+  }
+  .hero-actions .text-link {
+    white-space: nowrap;
+  }
+}
+/* PREMIUM MOBILE NAVIGATION MENU */
+@media (max-width: 1000px) {
+  .header-main-inner .nav-links.open {
+    background: linear-gradient(
+      135deg,
+      #102B46,
+      #1C5275,
+      #087F83
+    );
+    padding: 22px;
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 15px 30px rgba(16, 43, 70, 0.22);
+    gap: 22px;
+  }
+  .header-main-inner .nav-links.open > a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 5px 0;
+  }
+  .header-main-inner .nav-links.open > a:hover {
+    color: #A8DCD5;
+  }
+  .header-main-inner .nav-links.open .btn-small {
+    width: 100%;
+  }
+}
+/* FINAL HERO BACKGROUND FIX */
+section.hero {
+  background: url("./hero-healthcare-bg.png") center center / cover no-repeat !important;
+  min-height: 600px;
+}
+/* ===== NY MEDISURE SERVICES DROPDOWN ===== */
+.nav-dropdown {
+  display: inline-block;
+}
+.nav-dropdown summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: inherit;
+}
+.nav-dropdown summary::-webkit-details-marker {
+  display: none;
+}
+.nav-dropdown:hover .dropdown-arrow,
+.nav-dropdown[open] .dropdown-arrow {
+  transform: rotate(180deg);
+}
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 255px;
+  padding: 12px;
+  margin-top: 12px;
+  background: rgba(255,255,255,.97);
+  border: 1px solid rgba(8,127,131,.22);
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(16,43,70,.18);
+  backdrop-filter: blur(16px);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all .25s ease;
+}
+/* Open dropdown on hover or keyboard focus */
+.dropdown-menu a {
+  display: block;
+  padding: 12px 14px;
+  color: #102B46;
+  text-decoration: none;
+  border-radius: 9px;
+  transition: all .25s ease;
+}
+/* Matching glowing oval for other dropdowns */
+.dropdown-menu a::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #A8DCD5;
+  margin-right: 14px;
+  vertical-align: middle;
+  opacity: 0;
+  box-shadow: 0 0 10px #42E8D5;
+  transition: opacity .25s ease;
+}
+.dropdown-menu a:hover {
+  background: #EAF5F4;
+  color: #087F83;
+  padding-left: 19px;
+}
+.dropdown-menu a:hover::before {
+  opacity: 1;
+}
+/* Mobile: tap to open */
+@media (max-width: 1000px) {
+  .nav-dropdown {
+    width: 100%;
+  }
+  .dropdown-menu {
+    position: static;
+    display: none;
+    min-width: 100%;
+    margin-top: 8px;
+    box-shadow: none;
+    background: rgba(255,255,255,.12);
+    border-color: rgba(255,255,255,.2);
+  }
+  .nav-dropdown[open] .dropdown-menu {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .dropdown-menu a {
+    color: white;
+  }
+  .dropdown-menu a:hover {
+    color: #A8DCD5;
+    background: rgba(255,255,255,.12);
+  }
+}
+/* Match Our Services with other navigation links */
+.nav-dropdown:hover summary,
+.nav-dropdown[open] summary {
+  color: #FFFFFF !important;
+}
+/* ===== FINAL SERVICES DROPDOWN FIX ===== */
+/* Our Services matches the other navigation links */
+.nav-dropdown {
+  position: relative;
+  padding-bottom: 12px;
+  margin-bottom: -12px;
+}
+.nav-dropdown summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+/* Hover color */
+/* Dropdown panel */
+.nav-dropdown .dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: block;
+  min-width: 275px;
+  margin: 0;
+  padding: 12px;
+  background: linear-gradient(135deg, #102B46, #1C5275);
+  border: 1px solid rgba(168,220,213,.35);
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(16,43,70,.3);
+  z-index: 99999;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition: opacity .25s ease, transform .25s ease,
+              visibility .25s ease;
+}
+/* Automatically open when hovering */
+.nav-dropdown:hover .dropdown-menu,
+.nav-dropdown:focus-within .dropdown-menu,
+.nav-dropdown[open] .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+/* Dropdown text: full white */
+.nav-dropdown .dropdown-menu a {
+  display: block;
+  color: #FFFFFF !important;
+  padding: 12px 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.services-dropdown-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.services-dropdown-list > li {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 12px 12px 42px;
+  margin: 0;
+  color: #FFFFFF !important;
+  font-weight: 600;
+  line-height: 20px;
+  list-style: none;
+  border-radius: 8px;
+  cursor: default;
+}
+
+
+
+
+/* Glowing oval for Our Services dropdown */
+.services-dropdown-list li::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 14px;
+  height: 28px;
+  border-radius: 50%;
+  background: #A8DCD5;
+  opacity: 0;
+  box-shadow: 0 0 10px #42E8D5;
+  transition: opacity 0.25s ease;
+}
+
+.services-dropdown-list li:hover::before {
+  opacity: 1;
+  box-shadow: 0 0 10px #42E8D5;
+}
+.nav-dropdown .dropdown-menu a::before {
+  content: "•";
+  color: #A8DCD5;
+  margin-right: 10px;
+}
+.nav-dropdown .dropdown-menu a:hover,
+.nav-dropdown .services-dropdown-list li:hover {
+  color: #A8DCD5 !important;
+  background: rgba(255,255,255,.12);
+}
+/* Mobile tap behavior */
+@media (max-width: 1000px) {
+  .nav-dropdown .dropdown-menu {
+    position: static;
+    display: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+    background: rgba(255,255,255,.12);
+    box-shadow: none;
+  }
+  .nav-dropdown[open] .dropdown-menu {
+    display: block;
+  }
+}
+/* Match Our Services hover effect */
+.nav-dropdown summary {
+  color: #FFFFFF !important;
+  transition: color .25s ease;
+}
+.nav-dropdown:hover summary,
+.nav-dropdown:focus-within summary,
+.nav-dropdown[open] summary {
+  color: var(--teal) !important;
+}
+.nav-dropdown .dropdown-arrow {
+  color: inherit;
+}
+/* FIX: OUR SERVICES HEADING ORANGE ON HOVER */
+.nav-links .nav-dropdown > .nav-dropdown-trigger {
+  color: #FFFFFF !important;
+  transition: color .25s ease !important;
+}
+.nav-links .nav-dropdown:hover > .nav-dropdown-trigger,
+.nav-links .nav-dropdown > .nav-dropdown-trigger:hover {
+  color: #FF8C00 !important;
+}
+.nav-links .nav-dropdown:hover > .nav-dropdown-trigger .dropdown-arrow {
+  color: #FF8C00 !important;
+}
+/* OUR SERVICES - ORANGE HOVER */
+.nav-links details.nav-dropdown > summary {
+  color: #FFFFFF !important;
+  cursor: pointer;
+  transition: color .25s ease;
+}
+.nav-links details.nav-dropdown > summary:hover {
+  color: #FF8C00 !important;
+}
+.nav-links details.nav-dropdown > summary:hover .dropdown-arrow {
+  color: #FF8C00 !important;
+}
+/* ===== NY MEDISURE NAVIGATION FINAL COLORS ===== */
+/* Remove default button background */
+.nav-links .nav-dropdown-trigger {
+  background: transparent !important;
+  border: none !important;
+  color: #FFFFFF !important;
+  font: inherit;
+  font-weight: 600;
+  padding: 0;
+  cursor: pointer;
+  transition: color .25s ease;
+}
+/* Individual hover colors */
+.nav-dropdown:nth-of-type(1):hover .nav-dropdown-trigger {
+  color: #FF8C00 !important;
+}
+.nav-dropdown:nth-of-type(2):hover .nav-dropdown-trigger {
+  color: #48A9E6 !important;
+}
+.nav-dropdown:nth-of-type(3):hover .nav-dropdown-trigger {
+  color: #20B89A !important;
+}
+.nav-dropdown:nth-of-type(4):hover .nav-dropdown-trigger {
+  color: #B99AFF !important;
+}
+/* Dropdown panel */
+.nav-links .dropdown-menu {
+  background: linear-gradient(135deg, #102B46, #1C5275) !important;
+  border: 1px solid rgba(168,220,213,.35);
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(16,43,70,.25);
+}
+/* Dropdown text */
+.nav-links .dropdown-menu a {
+  color: #FFFFFF !important;
+}
+.nav-links .dropdown-menu a:hover {
+  background: rgba(255,255,255,.12);
+  color: #A8DCD5 !important;
+}
+/* Dropdown title and arrow alignment */
+.nav-dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.dropdown-arrow {
+  display: inline-block;
+  line-height: 1;
+  font-size: 15px;
+  transition: transform .25s ease;
+}
+.nav-dropdown:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+/* Simple dropdown headings */
+.dropdown-title {
+  color: #A8DCD5;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255,255,255,.25);
+}
+/* Match each dropdown title to its navigation hover color */
+.nav-dropdown:nth-of-type(1) .dropdown-title {
+  color: #FF8C00 !important;
+}
+.nav-dropdown:nth-of-type(2) .dropdown-title {
+  color: #48A9E6 !important;
+}
+.nav-dropdown:nth-of-type(3) .dropdown-title {
+  color: #20B89A !important;
+}
+.nav-dropdown:nth-of-type(4) .dropdown-title {
+  color: #B99AFF !important;
+}
+/* PREMIUM NY MEDISURE SERVICE CARDS */
+.services {
+  background: #F4F7FA;
+}
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+.service-card {
+  padding: 30px 26px;
+}
+.service-card:hover {
+  border-color: #087F83;
+}
+.service-icon {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #087F83;
+  font-size: 27px;
+  margin-bottom: 20px;
+}
+.service-card h3 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+.service-card p {
+  line-height: 1.75;
+  font-size: 14px;
+  min-height: 75px;
+}
+.service-card a {
+  text-decoration: none;
+}
+.service-card a:hover {
+  color: #1C5275;
+}
+@media (max-width: 900px) {
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+  .service-card p {
+    min-height: auto;
+  }
+}
+/* =====================================
+   NY MEDISURE - GLASS SERVICE CARDS
+===================================== */
+.service-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(255,255,255,.85);
+  background: rgba(255,255,255,.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 22px;
+  box-shadow:
+    0 8px 25px rgba(16,43,70,.07),
+    inset 0 1px 1px rgba(255,255,255,.95);
+  transition:
+    background .4s ease,
+    transform .4s ease,
+    box-shadow .4s ease,
+    border-color .4s ease;
+}
+/* Glossy light reflection */
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(255,255,255,.8),
+    rgba(255,255,255,.12) 45%,
+    transparent 75%
+  );
+  opacity: .65;
+  pointer-events: none;
+  z-index: -1;
+}
+/* Different glass colors on hover */
+/* Richer, darker glass hover colors */
+.service-card:nth-child(1):hover {
+  background: rgba(160, 200, 245, .88);
+  border-color: #6B9EDB;
+}
+.service-card:nth-child(2):hover {
+  background: rgba(145, 215, 195, .88);
+  border-color: #4AAB91;
+}
+.service-card:nth-child(3):hover {
+  background: rgba(190, 170, 235, .90);
+  border-color: #9879D0;
+}
+.service-card:nth-child(4):hover {
+  background: rgba(240, 195, 150, .90);
+  border-color: #D99A58;
+}
+.service-card:nth-child(5):hover {
+  background: rgba(238, 175, 195, .90);
+  border-color: #D17F9D;
+}
+.service-card:nth-child(6):hover {
+  background: rgba(145, 205, 220, .90);
+  border-color: #5CAABD;
+}
+/* Glossy hover glow */
+.service-card:hover {
+  transform: translateY(-9px);
+  box-shadow:
+    0 18px 38px rgba(16,43,70,.12),
+    0 0 22px rgba(255,255,255,.8),
+    inset 0 1px 2px rgba(255,255,255,1);
+}
+/* Glass icon containers */
+.service-icon {
+  border: 1px solid rgba(255,255,255,.85);
+  background: rgba(255,255,255,.65);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+.service-card:hover .service-icon {
+  transform: scale(1.12);
+  box-shadow: 0 8px 20px rgba(16,43,70,.12);
+}
+/* Keep text clear and readable */
+.service-card h3 {
+  color: #102B46;
+}
+.service-card p {
+  color: #526B7D;
+}
+.service-card a {
+  color: #087F83;
+  font-weight: 700;
+}
+/* ===== RICH ICON COLORS ON WHITE CARDS ===== */
+.service-card:nth-child(1) .service-icon {
+  background: linear-gradient(135deg, #B8D8FF, #8DBBFA);
+  color: #1556A8;
+  border: 1px solid #75A9ED;
+}
+.service-card:nth-child(2) .service-icon {
+  background: linear-gradient(135deg, #A9E8D4, #78D1B5);
+  color: #08765F;
+  border: 1px solid #65BFA2;
+}
+.service-card:nth-child(3) .service-icon {
+  background: linear-gradient(135deg, #D1C0FF, #B49BEF);
+  color: #6941A5;
+  border: 1px solid #A28ADB;
+}
+.service-card:nth-child(4) .service-icon {
+  background: linear-gradient(135deg, #FFD5A8, #F5B978);
+  color: #A65312;
+  border: 1px solid #E7A45D;
+}
+.service-card:nth-child(5) .service-icon {
+  background: linear-gradient(135deg, #F8C0D1, #E99BB6);
+  color: #A33C63;
+  border: 1px solid #D989A5;
+}
+.service-card:nth-child(6) .service-icon {
+  background: linear-gradient(135deg, #A9E1ED, #7CCBDD);
+  color: #176D83;
+  border: 1px solid #69B8C9;
+}
+/* Keep icons vivid on white backgrounds */
+.service-icon {
+  box-shadow:
+    0 5px 15px rgba(16,43,70,.10),
+    inset 0 1px 3px rgba(255,255,255,.85);
+}
+/* ===== PREMIUM ABOUT SECTION ===== */
+.about-section {
+  background: linear-gradient(135deg, #F4F7FA, #EAF2F6);
+  padding: 95px 0;
+}
+.about-grid {
+  align-items: center;
+  gap: 65px;
+}
+/* Glass visual panel */
+
+/* Premium NY Medisure glass visual panel */
+.about-glass-card {
+  position: relative;
+  overflow: visible;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  padding: 45px 38px;
+  min-height: 390px;
+  border-radius: 28px;
+
+  background:
+    radial-gradient(
+      circle at 50% 15%,
+      rgba(168, 220, 213, 0.24),
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #102B46 0%,
+      #1C5275 60%,
+      #087F83 100%
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  box-shadow:
+    0 25px 60px rgba(16, 43, 70, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 0 35px rgba(32, 184, 176, 0.12);
+
+  color: #FFFFFF;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-glass-card::before {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  right: -75px;
+  top: -85px;
+  border-radius: 50%;
+  background: rgba(168,220,213,.18);
+  filter: blur(12px);
+}
+.about-badge {
+  display: inline-block;
+  color: #A8DCD5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: rgba(255,255,255,.10);
+  border: 1px solid rgba(255,255,255,.20);
+}
+
+/* Premium 3D glass shield icon */
+.about-icon-large {
+  width: 105px;
+  height: 105px;
+  margin: 25px 0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 28px;
+  color: #D8FFF7;
+
+  background: linear-gradient(
+    145deg,
+    rgba(255,255,255,0.30) 0%,
+    rgba(168,220,213,0.18) 45%,
+    rgba(8,127,131,0.35) 100%
+  );
+
+  border: 1px solid rgba(255,255,255,0.48);
+
+  box-shadow:
+    0 18px 32px rgba(0,0,0,0.22),
+    0 0 32px rgba(32,184,176,0.32),
+    inset 0 3px 5px rgba(255,255,255,0.45),
+    inset 0 -8px 16px rgba(8,127,131,0.28);
+
+  transform: perspective(500px) rotateX(7deg);
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+/* Shield SVG */
+.about-icon-large svg {
+  width: 60px;
+  height: 60px;
+
+  filter:
+    drop-shadow(0 3px 3px rgba(0,0,0,0.25))
+    drop-shadow(0 0 9px rgba(168,220,213,0.55));
+}
+
+/* Subtle 3D hover effect */
+.about-icon-large:hover {
+  transform: perspective(500px) rotateX(0deg) translateY(-5px);
+
+  box-shadow:
+    0 24px 40px rgba(0,0,0,0.25),
+    0 0 40px rgba(32,184,176,0.45),
+    inset 0 3px 5px rgba(255,255,255,0.5);
+}
+
+
+/* Premium heading */
+.about-glass-card h3 {
+  color: #FFFFFF;
+  font-family: "Manrope", sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 12px 0 16px;
+  text-align: center;
+  text-shadow:
+    0 2px 12px rgba(0, 0, 0, 0.18),
+    0 0 24px rgba(168, 220, 213, 0.28);
+}
+
+/* Clear, readable description */
+.about-glass-card p {
+  color: #F0FAFC;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  text-align: center;
+  margin: 0;
+}
+
+/* Premium bottom label */
+.about-bottom-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  align-self: stretch;
+  gap: 16px;
+
+  margin-top: 38px;
+  padding-top: 18px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.28);
+
+  color: #C5FFF3;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+
+  text-shadow: 0 0 12px rgba(168, 220, 213, 0.25);
+}
+
+/* Benefits */
+.about-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+  margin: 30px 0;
+}
+.about-benefit {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border-radius: 16px;
+  background: rgba(255,255,255,.72);
+  border: 1px solid rgba(255,255,255,.95);
+  box-shadow: 0 7px 20px rgba(16,43,70,.06);
+  backdrop-filter: blur(12px);
+  transition: transform .3s ease, background .3s ease;
+}
+.about-benefit:hover {
+  transform: translateY(-5px);
+  background: rgba(219,242,240,.95);
+}
+.benefit-icon {
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #087F83;
+  background: #D8F0EB;
+  font-weight: 800;
+}
+.about-benefit h3 {
+  color: #102B46;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+.about-benefit p {
+  color: #687C8D;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .about-section {
+    padding: 65px 0;
+  }
+  .about-benefits {
+    grid-template-columns: 1fr;
+  }
+  .about-grid {
+    gap: 35px;
+  }
+}
+/* PREMIUM HOW IT WORKS SECTION */
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 850px) {
+  .premium-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .steps-section {
+    padding: 70px 0;
+  }
+  .premium-steps {
+    grid-template-columns: 1fr;
+  }
+  .premium-step {
+    min-height: auto;
+  }
+}
+/* PREMIUM HOW IT WORKS SECTION */
+.steps-section {
+  position: relative;
+  padding: 70px 0;
+  background: linear-gradient(135deg, #F4F7FA, #EAF2F7, #F7FAFC);
+  overflow: hidden;
+}
+.steps-section .center-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+.steps-section .center-heading p {
+  color: #687C8D;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-top: 16px;
+}
+.premium-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.premium-step {
+  position: relative;
+  padding: 32px 28px;
+  min-height: 290px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(28, 82, 117, 0.14);
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(16, 43, 70, 0.08);
+  backdrop-filter: blur(14px);
+}
+.step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+.step-number {
+  color: #087F83;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.step-icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #D8F2ED, #A8DCD5);
+  color: #087F83;
+  font-size: 25px;
+  box-shadow: 0 5px 15px rgba(8, 127, 131, 0.15);
+}
+.premium-step h3 {
+  color: #102B46;
+  font-size: 21px;
+  margin: 0 0 14px;
+}
+.premium-step p {
+  color: #687C8D;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+.step-line {
+  height: 3px;
+  width: 48px;
+  margin: 25px 0 14px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #087F83, #A8DCD5);
+}
+.premium-step small {
+  color: #1C5275;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 850px) {
+  .premium-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .steps-section {
+    padding: 70px 0;
+  }
+  .premium-steps {
+    grid-template-columns: 1fr;
+  }
+  .premium-step {
+    min-height: auto;
+  }
+}
+/* LIGHT BLUE STEP ICONS */
+.premium-step .step-icon {
+  background: linear-gradient(135deg, #E2F1FF, #B9DCFF);
+  color: #2878C7;
+  box-shadow: 0 5px 16px rgba(40, 120, 199, 0.14);
+  transition: all 0.3s ease;
+}
+/* ICON CHANGES COLOR WHEN CARD IS HOVERED */
+.premium-step:hover .step-icon {
+  background: linear-gradient(135deg, #B9DCFF, #83C1FF);
+  color: #0759A5;
+  box-shadow: 0 0 20px rgba(83, 169, 255, 0.4);
+  transform: scale(1.1);
+}
+/* PREMIUM GLASSY HOW IT WORKS CARDS */
+.premium-step {
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.premium-step:hover {
+  background: linear-gradient(
+    135deg,
+    #F0FAFF 0%,
+    #DDF4F6 55%,
+    #CDECF4 100%
+  ) !important;
+
+  border-color: rgba(32, 184, 176, 0.65);
+
+  box-shadow:
+    0 20px 45px rgba(16, 43, 70, 0.16),
+    0 0 25px rgba(32, 184, 176, 0.20),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+  transform: translateY(-7px);
+}
+/* IMPROVE HERO PHOTO CAPTION AND FLOATING NOTE */
+.visual-card.main-visual {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  border-radius: 20px;
+  overflow: visible;
+}
+.consultation-photo {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  margin-top: 14px;
+}
+.visual-bottom {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 2px 1px;
+  background: #ffffff;
+}
+.visual-bottom strong {
+  font-size: 15px;
+  color: #102B46;
+}
+.visual-bottom small {
+  font-size: 11px;
+  color: #687C8D;
+  margin-top: 5px;
+}
+.floating-note {
+  position: absolute;
+  z-index: 4;
+  bottom: 65px;
+  left: -25px;
+  background: rgba(255,255,255,.97);
+  padding: 14px 18px;
+  border-radius: 13px;
+  box-shadow: 0 12px 35px rgba(18,61,88,.16);
+}
+@media (max-width: 680px) {
+  .floating-note {
+    left: 5px;
+    bottom: 65px;
+  }
+}
+/* PREMIUM HERO PHOTO LABEL */
+.visual-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.mini-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 15px;
+  border-radius: 30px;
+  background: rgba(225, 244, 255, 0.9);
+  color: #15547D;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+.status-dot {
+  color: #20A6D2;
+  font-size: 12px;
+}
+/* HERO BUTTON SPACING AND ALIGNMENT */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.hero-actions .btn {
+  min-height: 48px;
+  padding: 14px 23px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 7px 20px rgba(8, 85, 120, 0.18);
+  transition: all .3s ease;
+}
+.hero-actions .btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 27px rgba(8, 85, 120, 0.3);
+}
+.hero-actions .text-link {
+  color: #15547D;
+  font-weight: 800;
+  text-decoration: none;
+}
+.hero-actions .text-link:hover {
+  color: #087F83;
+}
+/* THREE HERO BENEFIT POINTS */
+.trust-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #244A65;
+  font-size: 13px;
+  font-weight: 700;
+}
+@media (max-width: 680px) {
+  .hero-actions {
+    gap: 12px;
+  }
+  .trust-row {
+    gap: 12px;
+  }
+}
+/* PREMIUM COVERAGE STRIP */
+.service-strip {
+  background: rgba(255, 255, 255, 0.92);
+  border-bottom: 1px solid #DCEAF2;
+}
+.strip-inner {
+  min-height: 82px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.strip-inner > span {
+  color: #087F83;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+.strip-inner > b {
+  display: none;
+}
+.strip-inner strong,
+.strip-inner > strong {
+  color: #1C5275;
+  font-size: 14px;
+  font-weight: 800;
+  transition: color .25s ease;
+}
+.strip-inner strong:hover {
+  color: #168FC5;
+}
+@media (max-width: 680px) {
+  .strip-inner {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px 25px;
+    text-align: center;
+  }
+  .strip-inner > span {
+    width: 100%;
+  }
+}
+/* FINAL HERO TEXT SPACING */
+.hero-copy {
+  max-width: 590px;
+  position: relative;
+  z-index: 2;
+}
+.hero-copy h1 {
+  max-width: 570px;
+  line-height: 1.12;
+  letter-spacing: -1.2px;
+  margin-top: 18px;
+  margin-bottom: 20px;
+}
+.hero-intro {
+  max-width: 540px;
+  color: #294D67;
+  font-size: 15px;
+  line-height: 1.85;
+}
+.hero-actions {
+  margin-top: 24px;
+}
+.trust-row {
+  margin-top: 24px;
+  line-height: 1.6;
+}
+@media (max-width: 850px) {
+  .hero-grid {
+    gap: 30px;
+  }
+  .hero-copy h1 {
+    font-size: clamp(34px, 5vw, 46px);
+  }
+}
+@media (max-width: 680px) {
+  .hero-copy {
+    max-width: 100%;
+  }
+  .hero-copy h1 {
+    font-size: 38px;
+  }
+  .hero-intro {
+    font-size: 14px;
+  }
+}
+/* MATCHING LIGHT BLUE BENEFIT ICONS */
+.trust-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px 20px;
+}
+.trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #244A65;
+  font-size: 13px;
+  font-weight: 700;
+}
+.trust-icon {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #DCEEFF;
+  border: 1px solid #A9D5FA;
+  color: #2878C7;
+  font-size: 14px;
+  font-weight: 900;
+  transition: all .3s ease;
+}
+.trust-item:hover .trust-icon {
+  background: #B9DCFF;
+  color: #0759A5;
+  transform: scale(1.1);
+}
+/* CENTER THE CHECKMARK PERFECTLY */
+.trust-row .trust-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 25px;
+  height: 25px;
+  min-width: 25px;
+  padding: 0 !important;
+  line-height: 1 !important;
+  text-align: center;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 900;
+}
+/* NY MEDISURE FOOTER - IMPROVED READABILITY */
+.footer {
+  background: #102B46 !important;
+  color: #FFFFFF !important;
+}
+.footer .footer-main p,
+.footer .footer-main .brand-name,
+.footer .footer-main .brand-name small {
+  color: #FFFFFF !important;
+}
+.footer .footer-main p {
+  opacity: 0.95;
+}
+.footer .footer-contact a,
+.footer .legal p,
+.footer .legal p a {
+  color: #DCEBF5 !important;
+}
+.footer .legal p {
+  opacity: 1;
+  line-height: 1.8;
+}
+.footer .legal a:hover,
+.footer .footer-contact a:hover {
+  color: #A8DCD5 !important;
+}
+.footer .footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.footer .footer-contact a {
+  text-decoration: none;
+  font-weight: 600;
+}
+/* FOOTER AND CONTACT SPACING */
+.footer .footer-main {
+  display: grid;
+grid-template-columns: 1fr 1.4fr 1fr;
+  align-items: center;
+  column-gap: 40px;
+  row-gap: 24px;
+  padding-top: 38px;
+  padding-bottom: 38px;
+}
+.footer .footer-main > p {
+  margin: 0;
+  line-height: 1.8;
+  text-align: center;
+  justify-self: center;
+  max-width: 340px;
+}
+.footer .footer-contact {
+  padding-left: 20px;
+  gap: 16px;
+}
+.footer .legal {
+  padding-top: 24px;
+  padding-bottom: 24px;
+}
+.footer .legal p {
+  margin-bottom: 18px;
+}
+.footer .legal p:last-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.cta-inner {
+  gap: 48px;
+  padding-top: 42px;
+  padding-bottom: 42px;
+}
+.cta-inner .btn {
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+@media (max-width: 768px) {
+  .footer .footer-main {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .footer .footer-contact {
+    align-items: flex-start;
+    padding-left: 0;
+  }
+  .cta-inner {
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  .cta-inner .btn {
+    margin-right: 0;
+  }
+}
+/* FOOTER BRAND LOGO */
+.footer .brand-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.footer .brand-footer .brand-logo {
+  width: 180px;
+  height: auto;
+  max-height: 75px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+/* HEADER LOGO FIX */
+.site-header .brand-logo {
+  border-radius: 0;
+}
+/* =====================================
+   NY MEDISURE - PREMIUM CONTACT PAGE
+===================================== */
+.contact-page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 85px 0 90px;
+  color: #fff;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(168,220,213,.22), transparent 30%),
+    linear-gradient(120deg, #102B46, #1C5275 70%, #087F83);
+}
+.contact-page-hero .eyebrow {
+  color: #A8DCD5;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+.contact-page-hero h1 {
+  max-width: 760px;
+  margin: 18px 0;
+  color: #fff;
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+.contact-page-hero p {
+  max-width: 650px;
+  color: #E5F0F5;
+  font-size: 18px;
+  line-height: 1.8;
+}
+.contact-details-section {
+  padding: 85px 0 100px;
+  background: #F4F7FA;
+}
+.contact-page-heading {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+.contact-page-heading h2 {
+  color: #102B46;
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 14px 0;
+}
+.contact-page-heading p {
+  color: #687C8D;
+  font-size: 16px;
+  line-height: 1.8;
+}
+.contact-page-grid {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 28px;
+  align-items: stretch;
+}
+.contact-office-card,
+.contact-map,
+.contact-form-card {
+  background: #fff;
+  border: 1px solid #E4EBF0;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(16,43,70,.07);
+}
+.contact-office-card {
+  padding: 38px;
+}
+.contact-office-card h2 {
+  color: #102B46;
+  font-size: 27px;
+  margin: 0 0 30px;
+}
+.office-detail {
+  padding: 19px 0;
+  border-bottom: 1px solid #E4EBF0;
+}
+.office-detail h3 {
+  color: #087F83;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  margin: 0 0 9px;
+}
+.office-detail p,
+.office-detail a {
+  color: #20384D;
+  font-size: 16px;
+  line-height: 1.8;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.office-detail a:hover {
+  color: #087F83;
+}
+.directions-link {
+  display: inline-flex;
+  margin-top: 25px;
+  padding: 13px 22px;
+  color: #fff;
+  background: #087F83;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: .25s ease;
+}
+.directions-link:hover {
+  background: #102B46;
+  transform: translateY(-2px);
+}
+.contact-map {
+  overflow: hidden;
+  min-height: 100%;
+}
+.contact-map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 430px;
+  border: 0;
+}
+.contact-form-card {
+  max-width: 900px;
+  margin: 65px auto 0;
+  padding: 45px;
+}
+.contact-form-card h2 {
+  color: #102B46;
+  font-size: 32px;
+  margin: 12px 0;
+}
+.contact-form-card > p {
+  color: #687C8D;
+  line-height: 1.7;
+}
+.contact-form-card .form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+  margin: 28px 0;
+}
+.contact-form-card .form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #20384D;
+  font-weight: 700;
+  font-size: 14px;
+}
+.contact-form-card input,
+.contact-form-card select {
+  width: 100%;
+  min-height: 50px;
+  padding: 12px 14px;
+  color: #20384D;
+  background: #F8FAFC;
+  border: 1px solid #DCE5EC;
+  border-radius: 9px;
+  font: inherit;
+  outline: none;
+  transition: .2s ease;
+}
+.contact-form-card input:focus,
+.contact-form-card select:focus {
+  border-color: #087F83;
+  box-shadow: 0 0 0 3px rgba(8,127,131,.12);
+  background: #fff;
+}
+.contact-form-card .consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 24px 0;
+  color: #687C8D;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.contact-form-card .consent input {
+  width: 18px;
+  min-width: 18px;
+  min-height: 18px;
+  margin-top: 3px;
+  accent-color: #087F83;
+}
+.contact-form-card .form-submit {
+  width: 100%;
+  min-height: 54px;
+  border: 0;
+  border-radius: 10px;
+  background: linear-gradient(110deg, #087F83, #1C5275);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(8,127,131,.2);
+  transition: .25s ease;
+}
+.contact-form-card .form-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(8,127,131,.3);
+}
+.contact-form-card .form-note {
+  color: #687C8D;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 16px;
+}
+.contact-form-card .form-success {
+  padding: 25px;
+  border-radius: 12px;
+  background: #EAF7F4;
+  color: #102B46;
+}
+@media (max-width: 800px) {
+  .contact-page-hero {
+    padding: 60px 0;
+  }
+  .contact-details-section {
+    padding: 55px 0;
+  }
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-map iframe {
+    min-height: 330px;
+  }
+  .contact-office-card,
+  .contact-form-card {
+    padding: 26px;
+  }
+}
+@media (max-width: 520px) {
+  .contact-form-card .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .contact-page-hero h1 {
+    font-size: 36px;
+  }
+}
+/* Header button hover effect */
+.site-header .btn {
+  text-decoration: none !important;
+  position: relative;
+}
+.site-header .btn:hover {
+  background: #087F83 !important;
+  color: #FFFFFF !important;
+  border-color: #087F83 !important;
+  box-shadow: 0 6px 18px rgba(8, 127, 131, 0.35);
+  transform: translateY(-2px);
+}
+/* Remove decorative dot */
+.site-header .btn::before,
+.site-header .btn::after {
+  content: none !important;
+  display: none !important;
+}
+.hero-actions .btn,
+.hero-actions a.btn,
+.hero-actions .btn:hover {
+  text-decoration: none !important;
+}
+.about-copy a.btn,
+.about-copy a.btn:hover,
+.about-copy a.btn:focus {
+  text-decoration: none !important;
+}
+/* SERVICES PAGE HERO */
+.services-page-hero {
+  padding: 85px 0;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(168,220,213,.35), transparent 35%),
+    linear-gradient(135deg, #F4F7FA, #FFFFFF);
+  overflow: hidden;
+}
+.services-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 55px;
+}
+.services-hero-copy h1 {
+  font-size: clamp(38px, 5vw, 62px);
+  line-height: 1.12;
+  color: #102B46;
+  margin: 20px 0;
+}
+.services-hero-copy h1 em {
+  color: #087F83;
+  font-style: normal;
+}
+.services-hero-copy > p {
+  color: #687C8D;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 570px;
+}
+.services-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 30px;
+}
+.services-hero-actions a {
+  text-decoration: none;
+}
+.services-hero-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 35px;
+  color: #1C5275;
+  font-size: 13px;
+}
+.services-hero-image {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 22px 55px rgba(16,43,70,.16);
+}
+.services-hero-image img {
+  display: block;
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+}
+.services-image-note {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,.94);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  box-shadow: 0 8px 25px rgba(16,43,70,.12);
+}
+.services-image-note strong {
+  color: #102B46;
+  font-size: 17px;
+}
+.services-image-note span {
+  color: #687C8D;
+  font-size: 13px;
+}
+@media (max-width: 800px) {
+  .services-page-hero {
+    padding: 55px 0;
+  }
+  .services-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .services-hero-image img {
+    height: 330px;
+  }
+}
+/* OUR SERVICES PAGE BANNER */
+.services-banner-content {
+  width: 100%;
+}
+@media (max-width: 700px) {
+  .services-page-banner {
+    min-height: 240px;
+    background-position: 65% center;
+  }
+}
+/* NY MEDISURE SERVICES CARDS */
+.coverage-services {
+  padding: 85px 0 100px;
+  background: linear-gradient(
+  180deg,
+  #EAF7FC 0%,
+  #F4FAFD 45%,
+  #FFFFFF 100%
+);
+}
+.coverage-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 42px;
+}
+/* PREMIUM EXPLORE OUR SERVICES HEADING */
+/* PREMIUM SERVICES — CHECK MY OPTIONS BUTTON */
+.coverage-heading .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 15px 26px;
+  border-radius: 50px;
+  background: linear-gradient(
+    135deg,
+    #087F83 0%,
+    #10B7C8 55%,
+    #22D7E5 100%
+  );
+  color: #FFFFFF !important;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none !important;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 6px 20px rgba(8, 127, 131, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.coverage-heading .btn:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 10px 28px rgba(8, 127, 131, 0.35),
+    0 0 18px rgba(34, 215, 229, 0.25);
+}
+.coverage-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+/* NY MEDISURE — PREMIUM SERVICES CARDS */
+.coverage-card {
+  border-bottom: 4px solid #20CFE0;
+  padding: 12px;
+}
+.coverage-card-body {
+  padding: 20px 10px 12px;
+}
+.coverage-card-body h3 {
+  font-size: 19px;
+  color: #102B46;
+  margin: 0 0 12px;
+}
+.coverage-card-body p {
+  color: #687C8D;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 95px;
+}
+/* PREMIUM SERVICES — LEARN MORE BUTTONS */
+.coverage-card-body a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: fit-content;
+  margin-top: auto;
+  background: #E8F8FA;
+  color: #087F83;
+  padding: 9px 10px 9px 18px;
+  border: 1px solid #BCE9EE;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 13px;
+  text-decoration: none !important;
+  transition: background .25s ease, color .25s ease;
+}
+.coverage-card-body a span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  background: #087F83;
+  color: #FFFFFF;
+  font-size: 16px;
+}
+.coverage-card-body a:hover {
+  background: #087F83;
+  color: #FFFFFF;
+}
+.coverage-card-body a:hover span {
+  background: #FFFFFF;
+  color: #087F83;
+}
+@media (max-width: 900px) {
+  .coverage-card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .coverage-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .coverage-card-grid {
+    grid-template-columns: 1fr;
+  }
+  .coverage-services {
+    padding: 55px 0;
+  }
+  .coverage-card-body p {
+    min-height: 0;
+  }
+}
+/* =====================================
+   OUR SERVICES - FULL IMAGE HERO
+===================================== */
+.services-page-banner {
+  width: 100%;
+  padding: 0 !important;
+}
+/* OUR SERVICES — 3D HERO IMAGE */
+.services-page-banner .services-hero-image {
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+}
+/* Subtle overlay to make text readable */
+/* Place all text over the image */
+.services-page-banner .services-banner-content {
+  display: flex !important;
+  align-items: center;
+}
+/* Text styling */
+.services-page-banner p {
+  color: #FFFFFF !important;
+  font-size: 15px;
+}
+/* Mobile */
+@media (max-width: 600px) {
+  .services-page-banner {
+    min-height: 320px !important;
+  }
+  .services-page-banner .services-hero-image {
+    object-position: center;
+  }
+  .services-page-banner::after {
+    background: rgba(16, 43, 70, 0.48);
+  }
+}
+/* SHOW MORE OF THE SERVICES HERO IMAGE */
+@media (max-width: 600px) {
+  .services-page-banner {
+    min-height: 320px !important;
+  }
+}
+/* =====================================
+   NY MEDISURE - PREMIUM SERVICE CARDS
+===================================== */
+.coverage-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #E4EBF0;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 0 8px 25px rgba(16, 43, 70, 0.07);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+/* Lift card on hover */
+.coverage-card:hover {
+  transform: translateY(-7px);
+  border-color: #A8DCD5;
+  box-shadow:
+    0 18px 40px rgba(16, 43, 70, 0.14),
+    0 0 20px rgba(8, 127, 131, 0.12);
+}
+/* Service image */
+.coverage-card > img {
+  transition: transform 0.4s ease;
+}
+/* Gentle image zoom */
+/* Card title */
+.coverage-card h3 {
+  color: #102B46;
+  transition: color 0.3s ease;
+}
+.coverage-card:hover h3 {
+  color: #087F83;
+}
+/* Learn More button */
+.coverage-card-body > a {
+  text-decoration: none !important;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+.coverage-card-body > a:hover {
+  background: #087F83;
+  color: #FFFFFF;
+}
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .coverage-card,
+  .coverage-card > img,
+  .coverage-card h3,
+  .coverage-card-body > a {
+    transition: none;
+  }
+  .coverage-card:hover,
+  .coverage-card:hover > img {
+    transform: none;
+  }
+}
+/* FIX ALL SIX SERVICE CARD IMAGES */
+.coverage-card > img {
+  display: block !important;
+  width: 100% !important;
+  height: 210px !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #061B3D;
+  border-radius: 12px;
+  transform: none;
+}
+/* Keep images centered on hover */
+.coverage-card:hover > img {
+  transform: none !important;
+}
+/* Keep service cards consistent */
+.coverage-card {
+  display: flex;
+  flex-direction: column;
+}
+.coverage-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.coverage-card-body > a {
+  margin-top: auto;
+  align-self: flex-start;
+}
+/* CENTER OUR SERVICES HERO IMAGE */
+/* Keep heading above the image */
+/* NY MEDISURE HEADER LOGO FIX */
+.site-header .brand {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
+.site-header .brand-logo {
+  display: block !important;
+  width: 190px !important;
+  height: 75px !important;
+  object-fit: contain !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  /* Brighten dark lettering while retaining some color */
+  filter: brightness(1.8) contrast(1.1) !important;
+  opacity: 1 !important;
+}
+/* OUR SERVICES — PREMIUM HERO */
+/* ==================================
+   NY MEDISURE - SERVICES HERO UPDATE
+================================== */
+/* 3D HERO IMAGE */
+/* DARK GRADIENT FOR READABILITY */
+/* HERO CONTENT */
+.services-page-banner .services-hero-text {
+  color: white;
+}
+.services-page-banner .eyebrow {
+  margin-bottom: 16px;
+}
+/* MAIN HEADING */
+/* DESCRIPTION */
+.services-hero-description {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #E5F2F8;
+  max-width: 480px;
+  margin-bottom: 25px;
+}
+/* FEATURES */
+.services-hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 22px;
+  margin-bottom: 25px;
+}
+.services-hero-features span {
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 600;
+}
+/* BREADCRUMB */
+.services-breadcrumb {
+  font-size: 13px;
+  color: #D5E8F1;
+}
+.services-breadcrumb a {
+  color: #A8DCD5;
+  text-decoration: none;
+}
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .services-page-banner {
+    min-height: 500px !important;
+  }
+  .services-page-banner .services-hero-image {
+    object-position: 65% center;
+  }
+  .services-page-banner::after {
+    background: rgba(10, 31, 55, 0.70);
+  }
+  .services-page-banner .services-hero-text {
+    max-width: 100%;
+  }
+  .services-page-banner h1 {
+    font-size: 38px;
+  }
+}
+/* =========================================
+   NY MEDISURE — PREMIUM SERVICES HERO
+   MATCH SECOND REFERENCE IMAGE
+========================================= */
+.services-page-banner {
+  display: flex !important;
+  align-items: center !important;
+  isolation: isolate;
+}
+/* Full-width 3D image, no split layout */
+.services-page-banner .services-hero-image {
+  display: block !important;
+  border-radius: 0 !important;
+}
+/* Blend the left side into the background */
+.services-page-banner .services-banner-content {
+  width: min(1400px, calc(100% - 80px)) !important;
+  margin: 0 auto !important;
+}
+.services-page-banner .services-hero-text {
+  max-width: 620px !important;
+}
+.services-page-banner .eyebrow {
+  font-size: 14px !important;
+  letter-spacing: 4px !important;
+}
+.services-page-banner h1 {
+  font-size: clamp(42px, 5vw, 76px) !important;
+  font-weight: 800 !important;
+  line-height: 1.08 !important;
+  margin: 16px 0 22px !important;
+}
+.services-page-banner .services-hero-description {
+  font-size: 19px !important;
+  line-height: 1.6 !important;
+  color: #F0F8FC !important;
+  max-width: 520px;
+}
+.services-page-banner .services-hero-features span {
+  color: #FFFFFF !important;
+  font-size: 14px !important;
+}
+.services-page-banner .services-breadcrumb {
+  color: #D6EDF4 !important;
+}
+/* SERVICES HERO — PREMIUM CURVED CYAN EDGE */
+.services-page-banner {
+  border-bottom: 7px solid #20DCE8 !important;
+  border-radius: 0 0 50% 8% / 0 0 7% 3% !important;
+  box-shadow:
+    0 5px 12px rgba(0, 220, 235, 0.25),
+    0 10px 25px rgba(0, 170, 220, 0.12) !important;
+}
+/* Mobile */
+@media (max-width: 768px) {
+  .services-page-banner {
+    min-height: 560px !important;
+    border-radius: 0 0 25px 25px;
+  }
+  .services-page-banner .services-hero-image {
+    object-position: 65% center !important;
+  }
+  .services-page-banner::after {
+    background: rgba(4, 31, 57, 0.76) !important;
+  }
+  .services-page-banner .services-banner-content {
+    width: calc(100% - 40px) !important;
+  }
+  .services-page-banner h1 {
+    font-size: 42px !important;
+  }
+}
+/* SERVICES HERO — FULL WIDTH WITHOUT SPLIT */
+.services-page-banner {
+position: relative !important;
+min-height: 540px !important;
+overflow: hidden !important;
+background: #062847 !important;
+}
+/* Keep image covering the entire hero */
+.services-page-banner .services-hero-image {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center 55% !important;
+  z-index: 0 !important;
+}
+/* Smooth navy overlay */
+.services-page-banner::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(
+    90deg,
+    rgba(4, 31, 57, 0.96) 0%,
+    rgba(4, 31, 57, 0.80) 32%,
+    rgba(4, 31, 57, 0.35) 58%,
+    rgba(4, 31, 57, 0.05) 100%
+  ) !important;
+  z-index: 1 !important;
+  pointer-events: none;
+}
+.services-page-banner .services-banner-content {
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* SERVICES HERO — GLOWING TITLE UNDERLINE */
+.services-page-banner .services-title-glow {
+  width: 190px;
+  height: 5px;
+  margin: -8px 0 22px;
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    #16DCEB,
+    #75F5FF,
+    rgba(117, 245, 255, 0)
+  );
+  box-shadow:
+    0 0 10px rgba(22, 220, 235, 0.75),
+    0 0 20px rgba(22, 220, 235, 0.35);
+}
+/* SERVICES HERO — PREMIUM CHECKMARK FEATURES */
+.services-page-banner .services-hero-features {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 22px !important;
+  margin: 28px 0 !important;
+}
+.services-page-banner .services-hero-features .hero-feature {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  color: #FFFFFF !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  white-space: nowrap;
+}
+.services-page-banner .hero-feature-check {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 1px solid #6EF1F4;
+  background: rgba(14, 170, 187, 0.22);
+  color: #7CFFFF !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  box-shadow: 0 0 12px rgba(40, 230, 240, 0.35);
+}
+/* EXPLORE OUR SERVICES — STRONG TEXT VISIBILITY */
+/* Text above heading */
+.coverage-heading .eyebrow {
+  font-size: 17px !important;
+  font-weight: 800 !important;
+  letter-spacing: 3px !important;
+  opacity: 1 !important;
+  margin-bottom: 16px !important;
+}
+/* Main heading */
+.coverage-heading h2 {
+  font-size: clamp(38px, 4.5vw, 52px) !important;
+  font-weight: 900 !important;
+  line-height: 1.2 !important;
+  letter-spacing: -1px !important;
+  margin: 12px 0 18px !important;
+}
+/* Teal word: Services */
+.coverage-heading h2 em {
+  font-style: normal !important;
+}
+/* Text below heading */
+.coverage-heading p {
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  line-height: 1.75 !important;
+  opacity: 1 !important;
+  max-width: 850px;
+}
+@media (max-width: 600px) {
+  .coverage-heading h2 {
+    font-size: 34px !important;
+  }
+  .coverage-heading p {
+    font-size: 16px !important;
+  }
+}
+/* =====================================
+   NY MEDISURE — SERVICE CARD TEXT FIX
+===================================== */
+/* Make all six card titles darker and larger */
+.coverage-card .coverage-card-body h3 {
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  line-height: 1.4 !important;
+  margin-top: 18px !important;
+  margin-bottom: 14px !important;
+  opacity: 1 !important;
+}
+/* Make all six card descriptions more visible */
+.coverage-card .coverage-card-body p {
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.75 !important;
+  opacity: 1 !important;
+}
+/* Improve Learn More button text */
+.coverage-card .coverage-card-body a {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+}
+/* Mobile readability */
+@media (max-width: 600px) {
+  .coverage-card .coverage-card-body h3 {
+    font-size: 19px !important;
+  }
+  .coverage-card .coverage-card-body p {
+    font-size: 15px !important;
+  }
+}
+/* =====================================
+   NY MEDISURE — PREMIUM GLOSSY TEXT
+   SERVICES PAGE ONLY
+===================================== */
+/* HERO — OUR SERVICES TITLE */
+.services-page-banner h1 {
+  color: #FFFFFF !important;
+  text-shadow:
+    0 2px 3px rgba(0, 0, 0, 0.25),
+    0 0 18px rgba(170, 240, 255, 0.20);
+}
+/* HERO — CYAN SERVICES WORD */
+.services-page-banner h1 span {
+  color: #7CEEF5 !important;
+  text-shadow:
+    0 0 10px rgba(45, 225, 245, 0.30),
+    0 0 24px rgba(45, 225, 245, 0.15);
+}
+/* HERO — SMALL LABEL */
+.services-page-banner .eyebrow {
+  color: #C9F7FF !important;
+  font-weight: 800 !important;
+  text-shadow: 0 0 10px rgba(95, 230, 245, 0.30);
+}
+/* HERO — DESCRIPTION AND FEATURES */
+.services-page-banner .services-hero-description,
+.services-page-banner .hero-feature,
+.services-page-banner .services-breadcrumb {
+  color: #F4FBFF !important;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.25);
+}
+/* SECTION — SMALL UPPER LABEL */
+.coverage-heading .eyebrow {
+  color: #007E8C !important;
+  text-shadow: 0 1px 2px rgba(0, 90, 110, 0.15);
+}
+/* SECTION — MAIN HEADING */
+.coverage-heading h2 {
+  color: #082D4C !important;
+  text-shadow:
+    0 2px 3px rgba(255, 255, 255, 0.75),
+    0 4px 12px rgba(16, 70, 100, 0.12);
+}
+/* SECTION — TEAL SERVICES WORD */
+.coverage-heading h2 em {
+  color: #007F8D !important;
+  text-shadow:
+    0 2px 2px rgba(255, 255, 255, 0.70),
+    0 0 14px rgba(0, 190, 210, 0.18);
+}
+/* SECTION — DESCRIPTION */
+.coverage-heading p {
+  color: #24445E !important;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.65);
+}
+/* ALL SIX SERVICE CARD TITLES */
+.coverage-card .coverage-card-body h3 {
+  color: #082D4C !important;
+  text-shadow:
+    0 1px 1px rgba(255, 255, 255, 0.75),
+    0 2px 7px rgba(16, 70, 100, 0.12);
+}
+/* ALL SIX SERVICE CARD DESCRIPTIONS */
+.coverage-card .coverage-card-body p {
+  color: #24445E !important;
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.50);
+}
+/* SERVICE CARD BUTTON TEXT */
+.coverage-card .coverage-card-body a {
+  text-shadow: 0 1px 1px rgba(255, 255, 255, 0.25);
+}
+/* =====================================
+   NY MEDISURE — ACTIVE NAVIGATION GLOW
+===================================== */
+/* Active navigation link */
+.header-main-inner .nav-links a.active {
+  position: relative;
+  color: #8DF5FF !important;
+  text-shadow:
+    0 0 8px rgba(60, 230, 245, 0.65),
+    0 0 18px rgba(60, 230, 245, 0.30);
+}
+/* Glowing cyan underline */
+.header-main-inner .nav-links a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -9px;
+  height: 3px;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    #20DCE8,
+    #A0FAFF,
+    #20DCE8
+  );
+  box-shadow:
+    0 0 8px rgba(32, 220, 232, 0.75),
+    0 0 16px rgba(32, 220, 232, 0.35);
+}
+/* Small glowing dot */
+.header-main-inner .nav-links a.active::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -17px;
+  transform: translateX(-50%);
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #A0FAFF;
+  box-shadow: 0 0 8px #20DCE8;
+}
+/* PREMIUM GLOSSY HEADER CTA */
+.header-main-inner .nav-links a.btn-small {
+  color: #FFFFFF !important;
+  background: linear-gradient(
+    115deg,
+    #0A929F,
+    #16BED0,
+    #176A9B
+  ) !important;
+  border: 1px solid rgba(180, 255, 255, 0.65);
+  border-radius: 12px;
+  box-shadow:
+    0 5px 15px rgba(0, 200, 220, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  text-shadow: 0 1px 3px rgba(0, 40, 70, 0.4);
+  transition:
+    background 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+/* HOVER — BRIGHTER CYAN GLOW */
+.header-main-inner .nav-links a.btn-small:hover {
+  background: linear-gradient(
+    115deg,
+    #12B8C8,
+    #32DCEB,
+    #1689B4
+  ) !important;
+  box-shadow:
+    0 6px 22px rgba(32, 220, 232, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  transform: translateY(-2px);
+}
+
+/* =========================================
+   WHY NY MEDISURE PAGE
+   ========================================= */
+
+.about-page-banner {
+  position: relative;
+  overflow: hidden;
+  padding: 110px 24px 120px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 80% 20%,
+      rgba(168, 220, 213, 0.22),
+      transparent 38%),
+    linear-gradient(135deg, #102B46, #1C5275);
+  color: #FFFFFF;
+}
+
+.about-page-banner .container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.about-page-banner .eyebrow {
+  color: #A8DCD5;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.about-page-banner h1 {
+  color: #FFFFFF;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 800;
+  line-height: 1.12;
+  margin: 0 0 24px;
+  text-shadow: 0 0 25px rgba(168, 220, 213, 0.2);
+}
+
+.about-page-banner p {
+  color: #E0EDF4;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   NY MEDISURE - OUR MISSION SECTION
+   ========================================= */
+
+.about-mission-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #102B46, #1C5275);
+  color: #FFFFFF;
+}
+
+.about-mission-heading {
+  max-width: 780px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-mission-heading .eyebrow {
+  color: #A8DCD5;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.about-mission-heading h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(32px, 4vw, 46px);
+  line-height: 1.25;
+  color: #FFFFFF;
+  margin: 20px 0;
+}
+
+.about-mission-heading h2 em {
+  color: #A8DCD5;
+  font-style: normal;
+}
+
+.about-mission-heading p {
+  color: #DCEAF1;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.about-mission-card {
+  padding: 40px 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(168, 220, 213, 0.25);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  backdrop-filter: blur(12px);
+  text-align: center;
+  transition: transform .3s ease, background .3s ease;
+}
+
+.about-mission-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.mission-card-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 20px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #087F83, #20B8B0);
+  color: #FFFFFF;
+  font-size: 30px;
+  box-shadow: 0 0 24px rgba(32, 184, 176, 0.3);
+}
+
+.about-mission-card h3 {
+  color: #FFFFFF;
+  font-size: 23px;
+  margin: 0 0 15px;
+}
+
+.about-mission-card p {
+  color: #E0EDF4;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .about-mission-section {
+    padding: 65px 0;
+  }
+
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   ABOUT PAGE - WHY CHOOSE NY MEDISURE
+   ========================================= */
+
+.about-why-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #FFFFFF, #EEF8F9);
+}
+
+.about-why-heading {
+  max-width: 760px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.about-why-heading h2 {
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #102B46;
+  margin: 18px 0 22px;
+}
+
+.about-why-heading h2 em {
+  color: #087F83;
+  font-style: normal;
+}
+
+.about-why-heading p {
+  color: #63788A;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.about-why-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-why-card {
+  padding: 36px 25px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(8, 127, 131, 0.14);
+  box-shadow: 0 15px 40px rgba(16, 43, 70, 0.08);
+  backdrop-filter: blur(14px);
+  text-align: center;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.about-why-card:hover {
+  transform: translateY(-7px);
+  box-shadow:
+    0 22px 50px rgba(16, 43, 70, 0.14),
+    0 0 30px rgba(32, 184, 176, 0.15);
+}
+
+.about-why-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 24px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #087F83, #20B8B0);
+  color: #FFFFFF;
+  font-size: 30px;
+  box-shadow: 0 10px 25px rgba(8, 127, 131, 0.22);
+}
+
+.about-why-card h3 {
+  color: #102B46;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 15px;
+}
+
+.about-why-card p {
+  color: #63788A;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.about-why-action {
+  text-align: center;
+  margin-top: 45px;
+}
+
+@media (max-width: 1000px) {
+  .about-why-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .about-why-section {
+    padding: 65px 0;
+  }
+
+  .about-why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* PREMIUM FOOTER CONTACT ICONS */
+.footer .footer-contact a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  color: #FFFFFF !important;
+  font-size: 15px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.footer-contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  color: #D8FFF7;
+  background: rgba(168, 220, 213, 0.15);
+  border: 1px solid rgba(168, 220, 213, 0.35);
+  box-shadow: 0 0 14px rgba(32, 184, 176, 0.15);
+  font-size: 19px;
+}
+
+.footer .footer-contact a:hover {
+  color: #A8DCD5 !important;
+}
+
+/* BRIGHTER FOOTER DESCRIPTION */
+.footer .footer-main > p {
+  color: #F2FAFF !important;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.9;
+  opacity: 1;
+}
+
+/* FOOTER LEGAL TEXT */
+.footer .legal p {
+  color: #E2EEF7 !important;
+  font-size: 13px;
+  line-height: 1.9;
+  opacity: 1;
+}
+
+/* PRIVACY AND ACCESSIBILITY LINKS */
+.footer-legal-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.footer-legal-links a {
+  color: #FFFFFF !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-legal-links a:hover {
+  color: #A8DCD5 !important;
+}
+
+/* MOBILE FOOTER */
+@media (max-width: 768px) {
+  .footer .footer-contact a {
+    justify-content: flex-start;
+  }
+
+  .footer-legal-links {
+    gap: 18px;
+  }
+}
+/* FOOTER PHONE AND EMAIL ICONS */
+.footer .footer-contact a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.footer-contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  color: #D8FFF7;
+  background: rgba(168, 220, 213, 0.15);
+  border: 1px solid rgba(168, 220, 213, 0.35);
+  box-shadow: 0 0 14px rgba(32, 184, 176, 0.15);
+  font-size: 19px;
+}
+
+@media (max-width: 768px) {
+  .footer .footer-contact a {
+    justify-content: flex-start;
+  }
+}
+/* PREMIUM LANGUAGE SELECTOR */
+.language-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(168, 220, 213, 0.45);
+
+  box-shadow:
+    0 0 15px rgba(32, 184, 176, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.20);
+
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.language-switcher:hover {
+  background: rgba(168, 220, 213, 0.20);
+  box-shadow: 0 0 20px rgba(32, 184, 176, 0.30);
+  border-color: #A8DCD5;
+}
+
+.language-icon {
+  font-size: 18px;
+  display: inline-flex;
+  align-items: center;
+}

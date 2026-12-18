@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contact NY Medisure | Get in Touch</title>
+
+  <meta name="description" content="Contact NY Medisure for Medicare and Medicaid coverage guidance in New York.">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container header-main-inner">
+
+      <a class="brand" href="index.html">
+        <img
+          src="./ny-medisure-logo-footer.png"
+          alt="NY Medisure"
+          class="brand-logo"
+        >
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="index.html#services">Our Services</a>
+        <a href="index.html#about">Why NY Medisure</a>
+        <a href="index.html#steps">How It Works</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="contact-page-hero">
+      <div class="container">
+        <div class="eyebrow">WE'RE HERE TO HELP</div>
+        <h1>Let's talk about your coverage options.</h1>
+        <p>
+          Connect with NY Medisure for clear information and
+          personal guidance on Medicare and Medicaid options.
+        </p>
+      </div>
+    </section>
+
+   
+
+
+<section class="contact-details-section">
+  <div class="container">
+
+    <div class="contact-page-heading">
+      <div class="eyebrow dark-eyebrow">GET IN TOUCH</div>
+      <h2>We're here to help you move forward.</h2>
+      <p>
+        Contact NY Medisure for personal guidance and clear
+        information about your Medicare and Medicaid options.
+      </p>
+    </div>
+
+    <div class="contact-page-grid">
+
+      <div class="contact-office-card">
+        <h2>Visit or contact us</h2>
+
+        <div class="office-detail">
+          <h3>Office address</h3>
+          <p>
+            40-19 73rd Street, Floor 1<br>
+            Woodside, NY 11377
+          </p>
+        </div>
+
+        <div class="office-detail">
+          <h3>Phone</h3>
+          <a href="tel:+16319335464">631-933-5464</a>
+        </div>
+
+        <div class="office-detail">
+          <h3>Email</h3>
+          <a href="mailto:nymedisure@gmail.com">
+            nymedisure@gmail.com
+          </a>
+        </div>
+
+        <a
+          class="directions-link"
+          href="https://www.google.com/maps/search/?api=1&query=40-19%2073rd%20Street%2C%20Woodside%2C%20NY%2011377"
+          target="_blank"
+          rel="noopener noreferrer">
+          Get directions →
+        </a>
+      </div>
+
+      <div class="contact-map">
+        <iframe
+          src="https://maps.google.com/maps?q=40-19%2073rd%20Street%2C%20Woodside%2C%20NY%2011377&t=&z=15&ie=UTF8&iwloc=&output=embed"
+          width="100%"
+          height="400"
+          style="border:0;"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"
+          title="NY Medisure office location">
+        </iframe>
+      </div>
+
+    </div>
+
+    <div class="contact-form-card" id="contact-form">
+      <div class="eyebrow dark-eyebrow">SEND US A MESSAGE</div>
+      <h2>Request a coverage conversation</h2>
+      <p>Complete the form and our team can follow up with you.</p>
+
+      <form id="lead-form">
+        <div class="form-grid">
+
+          <label>Full name
+            <input name="name" autocomplete="name"
+              required placeholder="Your full name">
+          </label>
+
+          <label>Phone number
+            <input name="phone" type="tel"
+              autocomplete="tel" required
+              placeholder="Your phone number">
+          </label>
+
+          <label>Email address
+            <input name="email" type="email"
+              autocomplete="email"
+              placeholder="you@example.com">
+          </label>
+
+          <label>ZIP code
+            <input name="zip" inputmode="numeric"
+              pattern="[0-9]{5}" maxlength="5"
+              required placeholder="5-digit ZIP">
+          </label>
+
+          <label>What would you like to discuss?
+            <select name="interest">
+              <option>Medicare options</option>
+              <option>Medicaid options</option>
+              <option>Medicare and Medicaid</option>
+              <option>Prescription drug coverage</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label class="description-field">
+  Description
+  <textarea
+    name="description"
+    rows="5"
+    placeholder="Please tell us how we can help you..."
+  ></textarea>
+</label>
+
+        </div>
+        <div class="form-call-option">
+  <span>Prefer to speak with our team?</span>
+  <a href="tel:+16319335464">Call (631-933-5464)</a>
+</div>
+
+        <label class="consent">
+          <input type="checkbox" required>
+          I agree that NY Medisure may contact me about my request
+          using the information I provided. Consent is not a condition
+          of purchasing insurance. Message and data rates may apply.
+        </label>
+        <div class="cf-turnstile"
+     data-sitekey="0x4AAAAAAGHgU2tHfi4fFUOj">
+</div>
+        <button class="btn form-submit" type="submit">
+          Submit request →
+        </button>
+
+        <p class="form-note">
+          Your information will be used to respond to your inquiry.
+        </p>
+      </form>
+
+      <div class="form-success" hidden>
+        <h3>Thank You!</h3>
+        <p>Your inquiry has been submitted successfully.</p>
+        <p>A member of our team will review your request.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script src="./contact.js"></script>
+</body>
+</html>
+
+
