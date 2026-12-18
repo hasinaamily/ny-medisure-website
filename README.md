@@ -110,7 +110,20 @@ Customer Follow-Up
 
 ## Website Screenshots
 
-Screenshots will be added as development progresses.
+### 1. Homepage
+![Homepage](screenshots/homepage.png)
+
+### 2. Healthcare Services
+![Healthcare Services](screenshots/services.png)
+
+### 3. About NY Medisure
+![About NY Medisure](screenshots/about.png)
+
+### 4. Customer Inquiry Form
+![Contact Form](screenshots/contact.png)
+
+### 5. Automated Submission Confirmation
+![Confirmation](screenshots/confirmation.png)
 
 ## Challenges and Solutions
 
