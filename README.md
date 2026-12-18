@@ -1,8 +1,6 @@
 
 # NY Medisure – AI-Assisted Healthcare Website
 
-### 1. Homepage
-![NY Medisure Homepage](screenshots/homepage.png)
 ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -113,7 +111,7 @@ Customer Follow-Up
 ## Website Screenshots
 
 ### 1. Homepage
-![Homepage](screenshots/homepage.png)
+![NY Medisure Homepage](screenshots/homepage.png)
 
 ### 2. Healthcare Services
 ![Healthcare Services](screenshots/services.png)
